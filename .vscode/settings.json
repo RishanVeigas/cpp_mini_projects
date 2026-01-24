@@ -6,6 +6,7 @@
         "fstream": "cpp",
         "string": "cpp",
         "format": "cpp",
-        "optional": "cpp"
+        "optional": "cpp",
+        "text_encoding": "cpp"
     }
 }

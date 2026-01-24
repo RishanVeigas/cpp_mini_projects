@@ -392,7 +392,6 @@ public:
 int main()
 {
  
-
     cout << "Starting Student Management System...\n";
     StudentManager mgr("students.txt");
     mgr.menu();

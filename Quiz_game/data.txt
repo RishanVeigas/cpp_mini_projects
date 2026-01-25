@@ -1,0 +1,36 @@
+What is the capital of India?
+Delhi
+Mumbai
+Chennai
+Kolkata
+A
+Which language is used for system programming?
+Python
+Java
+C
+HTML
+C
+What does CPU stand for?
+Central Processing Unit
+Computer Processing Unit
+Control Program Unit
+Central Program Utility
+A
+Which data structure uses FIFO principle?
+Stack
+Array
+Queue
+Tree
+C
+What is the size of int in most 64-bit systems?
+2 bytes
+4 bytes
+8 bytes
+Depends on compiler
+B
+Which keyword is used to create an object in C++?
+new
+create
+object
+malloc
+A
